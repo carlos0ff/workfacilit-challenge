@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">WorkFacilit — Tech Challenge</title>
+<desc id="desc">Desafio independente. Uma mensagem de WhatsApp passa pela triagem e segue para uma das filas de atendimento.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081728"/><stop offset=".6" stop-color="#0E243A"/><stop offset="1" stop-color="#102D3A"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#08DDAC" stop-opacity=".17"/><stop offset="1" stop-color="#08DDAC" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.15" fill="#93D4EA" opacity=".19"/></pattern>
+  <clipPath id="edge"><rect width="1120" height="300" rx="26"/></clipPath>
+  <path id="in" d="M703 150H788" pathLength="100"/>
+  <path id="top" d="M851 150H889Q910 150 910 129V82Q910 60 932 60H989" pathLength="100"/>
+  <path id="mid" d="M851 150H989" pathLength="100"/>
+  <path id="low" d="M851 150H889Q910 150 910 171V218Q910 240 932 240H989" pathLength="100"/>
+</defs>
+<style>
+  .packet,.ring{opacity:0}
+  @media (prefers-reduced-motion:no-preference){
+    .packet{stroke-dasharray:20 160;animation:send 9s linear infinite}
+    .incoming{animation:receive 3s linear infinite}
+    .ring{animation:arrive 9s ease-out infinite}
+    .hub{animation:route 3s ease-in-out infinite}
+    .bubble{animation:float 3s ease-in-out infinite}
+    .typing{animation:write 3s ease-in-out infinite}
+    .second{animation-delay:-6s}
+    .third{animation-delay:-3s}
+  }
+  @keyframes receive{0%{opacity:0;stroke-dashoffset:20}7%,39%{opacity:1}44%,100%{opacity:0;stroke-dashoffset:-100}}
+  @keyframes send{0%,14%{opacity:0;stroke-dashoffset:20}16%,28%{opacity:1}30%,100%{opacity:0;stroke-dashoffset:-100}}
+  @keyframes arrive{0%,28%{opacity:0;transform:scale(.92)}30%{opacity:1}39%,100%{opacity:0;transform:scale(1.32)}}
+  @keyframes route{0%,33%,60%,100%{transform:scale(1)}45%{transform:scale(1.1)}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  @keyframes write{0%,26%,100%{transform:translateY(0)}12%{transform:translateY(-5px)}}
+</style>
+<g clip-path="url(#edge)">
+  <rect width="1120" height="300" fill="url(#bg)"/>
+  <rect x="570" width="550" height="300" fill="url(#grid)"/>
+  <circle cx="820" cy="150" r="295" fill="url(#glow)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <g transform="translate(60 65)" fill="none" stroke="#62F4C5" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8-7 0 0 8 7M26-7 34 0 26 7M20-10 14 10"/></g>
+    <text x="111" y="71" font-size="17" font-weight="700" letter-spacing="3.7" fill="#7BF1D0">TECH CHALLENGE</text>
+    <text x="54" y="170" font-size="93" font-weight="bold" letter-spacing="-4.8" fill="#F6FAFF">Work<tspan fill="#56EAB9">Facilit</tspan></text>
+    <text x="60" y="228" font-size="26" fill="#C3D7E7">Central de atendimento via WhatsApp</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3.5" stroke="#437284">
+    <use href="#in"/><use href="#top"/><use href="#mid"/><use href="#low"/>
+    <use href="#in" class="packet incoming" stroke="#68FCD0" stroke-width="5"/>
+    <use href="#top" class="packet" stroke="#78D3FF" stroke-width="5"/>
+    <use href="#mid" class="packet second" stroke="#68FCD0" stroke-width="5"/>
+    <use href="#low" class="packet third" stroke="#FFBC86" stroke-width="5"/>
+  </g>
+  <g transform="translate(664 150)">
+    <g class="bubble">
+      <path d="M-46-16Q-46-38-24-38H24Q46-38 46-16V9Q46 31 24 31H-10L-31 47Q-36 50-35 43L-33 29Q-46 25-46 9Z" fill="#56EAB9"/>
+      <g fill="#0B3443"><circle class="typing" cx="-18" cy="-3" r="5"/><circle class="typing" cy="-3" r="5" style="animation-delay:.13s"/><circle class="typing" cx="18" cy="-3" r="5" style="animation-delay:.26s"/></g>
+    </g>
+  </g>
+  <g transform="translate(820 150)">
+    <g class="hub">
+      <rect x="-35" y="-35" width="70" height="70" rx="15" transform="rotate(45)" fill="#12394B" stroke="#7AEDD6" stroke-width="2.5"/>
+      <path d="M-15 0H-8Q0 0 0-8V-9Q0-15 6-15H15M-8 0Q0 0 0 8V9Q0 15 6 15H15" fill="none" stroke="#E6FFFF" stroke-width="3.5"/>
+      <g fill="#E6FFFF"><circle cx="-15" r="5"/><circle cx="15" cy="-15" r="5"/><circle cx="15" cy="15" r="5"/></g>
+    </g>
+  </g>
+  <g transform="translate(1016 60)" stroke="#78D3FF" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect class="ring " x="-31" y="-31" width="62" height="62" rx="18"/>
+    <rect x="-31" y="-31" width="62" height="62" rx="18" fill="#123550" stroke-width="2"/>
+    <path d="M-14 3V-1A14 14 0 0 1 14-1V6Q14 14 5 14H2"/><rect x="-14" y="-2" width="6" height="11" rx="2"/><rect x="8" y="-2" width="6" height="11" rx="2"/>
+  </g>
+  <g transform="translate(1016 150)" stroke="#68FCD0" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect class="ring second" x="-31" y="-31" width="62" height="62" rx="18"/>
+    <rect x="-31" y="-31" width="62" height="62" rx="18" fill="#103D40" stroke-width="2"/>
+    <path d="M-11-15H11V15L6 12 0 15-6 12-11 15ZM-5-7H5M-5-1H5M-5 5H1"/>
+  </g>
+  <g transform="translate(1016 240)" stroke="#FFBC86" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <rect class="ring third" x="-31" y="-31" width="62" height="62" rx="18"/>
+    <rect x="-31" y="-31" width="62" height="62" rx="18" fill="#423237" stroke-width="2"/>
+    <circle cy="-8" r="7"/><path d="M-14 14V11C-14-1 14-1 14 11V14"/>
+  </g>
+</g>
+</svg>
