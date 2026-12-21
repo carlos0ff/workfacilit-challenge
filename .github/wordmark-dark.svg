@@ -7,6 +7,19 @@
   @keyframes glint{0%,16%,52%,100%{fill:#65dbc9}31%{fill:#f1f4ff}}
 }
 </style>
-<g transform="translate(35 52.5)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M6 49A43 41 0 1 1 28 85L8 93 13 73Q6 63 6 49" fill="#65dbc9"/><path d="M29 40H71M29 56H56" stroke="#0d1117" stroke-width="8"/></g></g>
+<defs>
+  <linearGradient id="silver" x1=".3" y1=".25" x2=".6" y2=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#9d9d9d"/></linearGradient>
+  <linearGradient id="aqua" x1=".4" y1=".3" x2=".85" y2=".95"><stop stop-color="#25d9cf"/><stop offset="1" stop-color="#149db0"/></linearGradient>
+  <linearGradient id="bar"><stop offset=".3" stop-color="#25d9cf"/><stop offset="1" stop-color="#149db0"/></linearGradient>
+</defs>
+<g class="symbol">
+  <g transform="translate(17 55) scale(.072)">
+    <path fill="url(#silver)" d="M26 55H205Q340 55 395 183L578 609 737 234 898 617 649 1196C623 1257 535 1258 509 1197Z"/>
+    <path fill="#000" opacity=".24" d="M695 334L737 234 898 617 856 714Z"/>
+    <path fill="url(#aqua)" d="M661 55H832Q970 55 1028 185L1358 954Q1371 984 1357 1016L1282 1193C1255 1256 1169 1257 1141 1194Z"/>
+    <path fill="url(#bar)" d="M1103 55H1768L1741 118Q1678 272 1534 272H1194Z"/>
+    <path fill="url(#silver)" d="M1250 404H1504L1378 709Z"/>
+  </g>
+</g>
 <text x="158" y="129.06" font-family="Arial, Helvetica, sans-serif" font-size="83" font-weight="900" letter-spacing="-3" textLength="927" lengthAdjust="spacingAndGlyphs" fill="#f1f4ff">WorkFacilit <tspan class="accent" fill="#65dbc9">Challenge</tspan></text>
 </svg>
