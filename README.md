@@ -1,33 +1,20 @@
 <p align="center">
-  <img src="./.github/workfacilit-tech-challenge.svg" width="100%" alt="WorkFacilit Tech Challenge — Central de atendimento via WhatsApp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="640" alt="WorkFacilit Challenge">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/workfacilit-challenge/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/workfacilit-challenge?style=for-the-badge&labelColor=1f2328&label=Stars&logo=github&logoColor=white&color=e3b341" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/workfacilit-challenge?style=for-the-badge&labelColor=1f2328&label=Forks&logo=git&logoColor=F05032&color=2f81f7" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/workfacilit-challenge/issues"><img src="https://img.shields.io/github/issues/carlos0ff/workfacilit-challenge?style=for-the-badge&labelColor=1f2328&label=Issues&logo=github&logoColor=white&color=3fb950" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/issues"><img src="https://img.shields.io/github/issues/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
   <a href="#desafio"><img src="https://img.shields.io/badge/Status-Desafio-f0883e?style=for-the-badge&labelColor=1f2328&label=Status&logo=githubactions&logoColor=f0883e&color=f0883e" alt="Status Desafio"></a>
-  <a href="#tecnologias"><img src="https://img.shields.io/badge/Linguagem-PHP-777BB4?style=for-the-badge&labelColor=1f2328&label=Linguagem&logo=php&logoColor=9296CB&color=777BB4" alt="Linguagem PHP"></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQLite-13547A?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/PHPUnit-3555A2?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
-  <img src="https://img.shields.io/badge/Docker-156BC1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/WhatsApp-128C60?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</p>
+# WorkFacilit Challenge
 
-<p align="center">
-  <a href="#desafio">Desafio</a> ·
-  <a href="#tecnologias">Tecnologias</a> ·
-  <a href="#regras">Regras</a> ·
-  <a href="#api">API</a> ·
-  <a href="#testes">Testes</a> ·
-  <a href="#entrega">Entrega</a> ·
-  <a href="#avaliação">Avaliação</a>
-</p>
+Desafio de backend para construir uma API de atendimento via WhatsApp que evite mensagens duplicadas e garanta que apenas um atendente assuma cada conversa.
 
 > **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
 

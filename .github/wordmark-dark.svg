@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="205" viewBox="0 0 1120 205" role="img" aria-label="WorkFacilit Challenge">
+<style>
+@media(prefers-reduced-motion:no-preference){
+  .symbol{animation:lift 5s ease-in-out infinite}
+  .accent{animation:glint 5s ease-in-out infinite}
+  @keyframes lift{0%,35%,100%{transform:translateY(0)}15%{transform:translateY(-6px)}}
+  @keyframes glint{0%,16%,52%,100%{fill:#65dbc9}31%{fill:#f1f4ff}}
+}
+</style>
+<g transform="translate(35 52.5)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M6 49A43 41 0 1 1 28 85L8 93 13 73Q6 63 6 49" fill="#65dbc9"/><path d="M29 40H71M29 56H56" stroke="#0d1117" stroke-width="8"/></g></g>
+<text x="158" y="129.06" font-family="Arial, Helvetica, sans-serif" font-size="83" font-weight="900" letter-spacing="-3" textLength="927" lengthAdjust="spacingAndGlyphs" fill="#f1f4ff">WorkFacilit <tspan class="accent" fill="#65dbc9">Challenge</tspan></text>
+</svg>
