@@ -2,9 +2,9 @@
 <style>
 @media(prefers-reduced-motion:no-preference){
   .symbol{animation:lift 5s ease-in-out infinite}
-  .accent{animation:glint 5s ease-in-out infinite}
+  .wing{animation:extend 5s ease-in-out infinite}
+  @keyframes extend{0%,40%,100%{transform:translateX(0)}20%{transform:translateX(70px)}}
   @keyframes lift{0%,35%,100%{transform:translateY(0)}15%{transform:translateY(-6px)}}
-  @keyframes glint{0%,16%,52%,100%{fill:#006d86}31%{fill:#172039}}
 }
 </style>
 <defs>
@@ -17,10 +17,10 @@
     <path fill="url(#silver)" d="M26 55H205Q340 55 395 183L578 609 737 234 898 617 649 1196C623 1257 535 1258 509 1197Z"/>
     <path fill="#000" opacity=".24" d="M695 334L737 234 898 617 856 714Z"/>
     <path fill="url(#aqua)" d="M661 55H832Q970 55 1028 185L1358 954Q1371 984 1357 1016L1282 1193C1255 1256 1169 1257 1141 1194Z"/>
-    <path fill="url(#bar)" d="M1103 55H1768L1741 118Q1678 272 1534 272H1194Z"/>
+    <path class="wing" fill="url(#bar)" d="M1103 55H1768L1741 118Q1678 272 1534 272H1194Z"/>
     <path fill="url(#silver)" d="M1250 404H1504L1378 709Z"/>
   </g>
 </g>
-<text x="158" y="129.06" font-family="Arial, Helvetica, sans-serif" font-size="83" font-weight="900" letter-spacing="-3" textLength="927" lengthAdjust="spacingAndGlyphs" fill="#172039">WorkFacilit <tspan class="accent" fill="#006d86">Challenge</tspan></text>
+<text x="158" y="129.06" font-family="Arial, Helvetica, sans-serif" font-size="83" font-weight="900" letter-spacing="-3" textLength="927" lengthAdjust="spacingAndGlyphs" fill="#172039">WorkFacilit <tspan fill="#006d86">Challenge</tspan></text>
 <text x="621.5" y="173" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" fill="#243347">Atendimento em equipe pelo WhatsApp</text>
 </svg>
