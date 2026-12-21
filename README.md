@@ -6,10 +6,16 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
   <a href="https://github.com/carlos0ff/workfacilit-challenge/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <a href="https://github.com/carlos0ff/workfacilit-challenge/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/SQLite-13547A?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <a href="https://github.com/carlos0ff/workfacilit-challenge/issues"><img src="https://img.shields.io/github/issues/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/PHPUnit-3555A2?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
   <a href="#desafio"><img src="https://img.shields.io/badge/Status-Desafio-f0883e?style=for-the-badge&labelColor=1f2328&label=Status&logo=githubactions&logoColor=f0883e&color=f0883e" alt="Status Desafio"></a>
+  <img src="https://img.shields.io/badge/Docker-156BC1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/WhatsApp-128C60?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </p>
 
 # WorkFacilit Challenge
