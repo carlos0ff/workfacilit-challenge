@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="WorkFacilit Challenge">
+    <img src="./.github/wordmark.svg" width="640" alt="WorkFacilit Challenge — Atendimento em equipe pelo WhatsApp">
   </picture>
-</p>
-
-<p align="center">
-  Desafio de atendimento pelo WhatsApp com vários atendentes.
 </p>
 
 <p align="center">
