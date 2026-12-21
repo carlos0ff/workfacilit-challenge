@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="WorkFacilit Challenge — Atendimento em equipe pelo WhatsApp">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/workfacilit-challenge-dark.svg">
+    <img src="./.github/workfacilit-challenge.svg" width="640" alt="WorkFacilit Challenge — Atendimento em equipe pelo WhatsApp">
   </picture>
 </p>
 
