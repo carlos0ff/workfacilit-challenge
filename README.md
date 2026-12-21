@@ -29,6 +29,8 @@
   <a href="#avaliação">Avaliação</a>
 </p>
 
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
+
 ## Desafio
 
 Ana pede a segunda via de um boleto pelo WhatsApp. Antes de receber uma resposta, envia outra mensagem. O provedor entrega essa segunda mensagem duas vezes. Ao mesmo tempo, dois atendentes tentam assumir a conversa.
