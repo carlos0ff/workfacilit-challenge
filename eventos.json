@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "evt-01",
+    "contact_id": "ana-01",
+    "text": "preciso da segunda via do boleto"
+  },
+  {
+    "event_id": "evt-02",
+    "contact_id": "bruno-01",
+    "text": "Sem conexão desde ontem"
+  },
+  {
+    "event_id": "evt-03",
+    "contact_id": "ana-01",
+    "text": "Podem enviar por aqui?"
+  },
+  {
+    "event_id": "evt-03",
+    "contact_id": "ana-01",
+    "text": "Podem enviar por aqui?"
+  },
+  {
+    "event_id": "evt-04",
+    "contact_id": "caio-01",
+    "text": "Quero conhecer os planos"
+  },
+  {
+    "event_id": "evt-05",
+    "contact_id": "ana-01",
+    "text": "Ainda não recebi o boleto"
+  }
+]
