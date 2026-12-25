@@ -1,58 +1,190 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/workfacilit-challenge-dark.svg">
+    <img src="./.github/workfacilit-challenge.svg" width="640" alt="WorkFacilit Challenge — Atendimento em equipe pelo WhatsApp">
+  </picture>
 </p>
 
-## About Laravel
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/SQLite-13547A?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="https://github.com/carlos0ff/workfacilit-challenge/issues"><img src="https://img.shields.io/github/issues/carlos0ff/workfacilit-challenge?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/PHPUnit-3555A2?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
+  <a href="#desafio"><img src="https://img.shields.io/badge/Status-Desafio-f0883e?style=for-the-badge&labelColor=1f2328&label=Status&logo=githubactions&logoColor=f0883e&color=f0883e" alt="Status Desafio"></a>
+  <img src="https://img.shields.io/badge/Docker-156BC1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/WhatsApp-128C60?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+# WorkFacilit Challenge
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Desafio de backend para construir uma API de atendimento via WhatsApp que evite mensagens duplicadas e garanta que apenas um atendente assuma cada conversa.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
 
-## Learning Laravel
+## Desafio
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Ana pede a segunda via de um boleto pelo WhatsApp. Antes de receber uma resposta, envia outra mensagem. O provedor entrega essa segunda mensagem duas vezes. Ao mesmo tempo, dois atendentes tentam assumir a conversa.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Construa uma API REST que termine esse cenário com um atendimento, duas mensagens e um único responsável.** O histórico deve mostrar como a conversa chegou à fila financeira e quem a assumiu.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Exercício independente de backend inspirado nas soluções de [atendimento da WorkFacilit](https://www.workfacilit.com/). A empresa não participa da elaboração ou avaliação deste desafio. Os dados são fictícios.
 
-## Agentic Development
+| Nível sugerido | Tempo estimado | Material disponível |
+| --- | --- | --- |
+| Júnior avançado a pleno | 6 a 8 horas | Enunciado e [seis eventos de teste](./eventos.json) |
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Tecnologias
 
-```bash
-composer require laravel/boost --dev
+Implemente a API em **PHP com Laravel**. Escolha PostgreSQL ou SQLite para persistência. Use PHPUnit ou outro framework de testes compatível. Docker é opcional.
 
-php artisan boost:install
+Simule o WhatsApp com requisições HTTP locais. O exercício dispensa conta no provedor, chaves de API, serviços pagos e envio de mensagens reais.
+
+## Regras
+
+### Uma conversa ativa por contato
+
+- Abra um atendimento quando o contato não tiver outro em `open` ou `in_progress`.
+- Anexe novas mensagens ao atendimento ativo, mantendo fila e responsável.
+- Após o encerramento, uma mensagem inédita inicia outro atendimento. Preserve o histórico anterior.
+- Grave em UTC o horário de recebimento no servidor. Registre abertura, atribuição e encerramento com horário e autor. A abertura é uma ação do sistema.
+
+### Triagem automática
+
+Use apenas a primeira mensagem do atendimento. Ignore acentos e diferenças entre maiúsculas e minúsculas. A primeira regra aplicável vence.
+
+| Prioridade | A mensagem contém | Fila |
+| --- | --- | --- |
+| 1 | `boleto`, `cobrança` ou `segunda via` | `financeiro` |
+| 2 | `erro`, `sem conexão` ou `falha` | `suporte` |
+| 3 | Nenhum dos termos acima | `geral` |
+
+Por exemplo, “Erro ao gerar o boleto” vai para o financeiro. A mensagem seguinte, “Podem enviar por aqui?”, permanece nessa fila.
+
+### Responsabilidade e concorrência
+
+```mermaid
+stateDiagram-v2
+    [*] --> open : Primeira mensagem
+    open --> in_progress : Atendente assume
+    in_progress --> closed : Responsável encerra
+    closed --> [*]
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Crie dois atendentes de demonstração com IDs `1` e `2`. Se os dois tentarem assumir a mesma conversa simultaneamente, apenas um recebe `200`. O outro recebe `409`. Registre uma única atribuição.
 
-## Contributing
+Para este exercício, envie o ID do atendente no corpo da requisição. Na entrega, explique como obteria essa identidade por autenticação em produção.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## API
 
-## Code of Conduct
+Todas as requisições com corpo e todas as respostas usam JSON. Os exemplos descrevem o contrato esperado da implementação.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Receber uma mensagem
 
-## Security Vulnerabilities
+```http
+POST /api/webhooks/whatsapp
+Content-Type: application/json
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+{
+  "event_id": "evt-01",
+  "contact_id": "ana-01",
+  "text": "preciso da segunda via do boleto"
+}
+```
 
-## License
+Os três campos são strings obrigatórias. Rejeite valores em branco, identificadores acima de 100 caracteres e textos acima de 2.000 caracteres.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Exemplo de resposta para um evento inédito, com IDs ilustrativos.
+
+```json
+{
+  "ticket_id": 1,
+  "message_id": 1,
+  "duplicate": false
+}
+```
+
+| Situação | HTTP | Resultado |
+| --- | --- | --- |
+| Evento inédito | `201` | Grave a mensagem e retorne os IDs com `duplicate: false`. |
+| Mesmo evento, contato e texto | `200` | Retorne os IDs originais com `duplicate: true`, sem alterar o histórico. |
+| Mesmo evento com outro contato ou texto | `409` | Recuse a alteração e preserve o registro original. |
+| Campos inválidos | `422` | Indique os campos com erro. |
+
+Verifique a duplicidade antes de abrir uma conversa. Uma reentrega após o encerramento deve retornar os IDs originais mesmo que o contato já tenha iniciado outro atendimento.
+
+### Consultar e atender
+
+| Método | Rota | Comportamento |
+| --- | --- | --- |
+| `GET` | `/api/tickets` | Liste 20 atendimentos por página, do mais antigo ao mais recente. |
+| `GET` | `/api/tickets/{id}` | Retorne contato, fila, estado, responsável, mensagens e histórico em ordem cronológica. Desempate horários pelo ID. |
+| `POST` | `/api/tickets/{id}/claim` | Atribua um atendimento aberto ao agente informado. |
+| `POST` | `/api/tickets/{id}/close` | Encerre um atendimento em andamento a pedido do responsável. |
+
+A listagem aceita filtros combináveis por `status`, `queue` e `agent_id`. Por exemplo, `GET /api/tickets?status=in_progress&queue=financeiro&agent_id=1&page=1`.
+
+Use `{"agent_id": 1}` no corpo das ações de atribuição e encerramento. Retorne `200` em caso de sucesso, `404` para atendimento inexistente, `422` para agente inválido, `409` para transição inválida e `403` quando outro agente tentar encerrar uma conversa em andamento.
+
+## Testes
+
+### Preparar a demonstração
+
+```bash
+git clone https://github.com/carlos0ff/workfacilit-challenge.git
+cd workfacilit-challenge
+```
+
+O repositório contém o enunciado e a massa de teste. Depois de implementar e iniciar a API, use uma base vazia com os dois atendentes cadastrados. O exemplo abaixo usa Bash, `curl` e `jq`. Ajuste a porta se necessário.
+
+```bash
+API=http://localhost:8000/api
+
+enviar_evento() {
+  jq -c ".[$1]" eventos.json | curl -sS -w '\nHTTP %{http_code}\n' \
+    -H 'Content-Type: application/json' -H 'Accept: application/json' \
+    --data-binary @- "$API/webhooks/whatsapp"
+}
+
+for i in 0 1 2 3 4; do enviar_evento "$i"; done
+```
+
+### Roteiro de aceitação
+
+| Passo | Ação | Resultado esperado |
+| --- | --- | --- |
+| 1 | Envie os cinco primeiros objetos, conforme o comando acima. | `201, 201, 201, 200, 201`. Três atendimentos abertos, um por fila, e quatro mensagens. Duas são de Ana. |
+| 2 | Faça os dois atendentes disputarem a conversa de Ana. | Um `200`, um `409` e uma atribuição no histórico. |
+| 3 | Tente encerrar com o perdedor e depois com o responsável. | `403` seguido de `200`. |
+| 4 | Reenvie o quarto objeto com `enviar_evento 3`. | `200` com o ID do atendimento encerrado. O total continua em três atendimentos. |
+| 5 | Envie o último objeto com `enviar_evento 5`. | Um novo atendimento financeiro para Ana. Agora são três abertos, um encerrado e cinco mensagens. |
+| 6 | Altere apenas o texto de `evt-05`. Depois envie um novo ID com texto vazio. | `409` e `422`, sem novas gravações. |
+
+Automatize também o recebimento simultâneo de duas mensagens inéditas do mesmo contato. As duas devem ser preservadas no mesmo atendimento ativo.
+
+## Entrega
+
+- Código da API, migrações e dados dos dois atendentes.
+- Instruções para instalar, configurar o banco, iniciar a API e executar os testes.
+- Testes automatizados para o fluxo principal, erros e concorrência.
+- Uma explicação curta de como o banco evita mensagens duplicadas e dois responsáveis simultâneos.
+- Se faltar tempo, registre o que ficou pendente e como concluiria a implementação.
+
+## Avaliação
+
+| Critério | Pontos |
+| --- | ---: |
+| Recebimento, classificação, histórico e ciclo do atendimento | 30 |
+| Integridade dos dados, reentregas e concorrência | 25 |
+| Testes automatizados de sucesso e falha | 20 |
+| Contratos HTTP, validação, paginação e filtros | 15 |
+| Clareza do código e reprodução local | 10 |
+| **Total** | **100** |
+
+**Extensão opcional** — Crie um painel em Vue 3 e Inertia com as três filas e o tempo de espera de cada conversa aberta. A pontuação considera apenas a API.
+
+---
+
+<p align="center"><a href="https://github.com/carlos0ff">@carlos0ff</a> · <a href="#desafio">Voltar ao desafio</a></p>
